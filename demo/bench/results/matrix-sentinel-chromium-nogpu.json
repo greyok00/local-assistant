@@ -1,0 +1,28 @@
+{
+  "app": "sentinel",
+  "mode": "chromium-nogpu",
+  "at": "2026-10-30T15:49:41.217Z",
+  "ok": true,
+  "problems": [],
+  "timeline": [
+    "0s open http://127.0.0.1:8082/",
+    "1s panel present",
+    "2s status: Engine cold",
+    "8s status: Online",
+    "8s ask",
+    "31s answer text present"
+  ],
+  "status": "Online",
+  "readyMs": 8132,
+  "answers": [
+    "The latest developments in the wire feed appear to be related to the Israeli election and its outcome, with reports indicating that the result was close but ultimately not won by one party over another."
+  ],
+  "answer": "The latest developments in the wire feed appear to be related to the Israeli election and its outcome, with reports indicating that the result was close but ultimately not won by one party over another.",
+  "messageCount": 3,
+  "systemRows": [
+    "SentinelGood morning. I read the live wire as it lands and answer your questions here — try asking about a headline in the feed."
+  ],
+  "banned": [],
+  "errors": [],
+  "ms": 37497
+}

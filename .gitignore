@@ -1,0 +1,8 @@
+
+# local build/test artifacts and vendored runtimes stay out of the repo
+demo/build/
+product/node_modules/
+wordpress/product-node/
+product/.cache/
+demo/bench/
+product/release/

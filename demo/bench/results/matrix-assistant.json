@@ -1,0 +1,20 @@
+{
+  "at": "2026-10-30T15:50:52.883Z",
+  "base": "http://127.0.0.1:4192/",
+  "results": [
+    {
+      "case": "chromium-gpu",
+      "ok": true,
+      "problems": [],
+      "readyMs": 4856,
+      "status": "Online",
+      "answer": "In digital forensics, the chain of custody refers to the systematic and scientifically rigorous process of acquiring, preserving, and documenting digital evidence from electronic devices, ensuring that the evidence remains unchanged and admissible in legal proceedings. It establishes a verifiable sequence of handling procedures from evidence acquisition to presentation, helping to prevent alterati",
+      "sources": 5,
+      "panelChars": 1158,
+      "statusText": "Online",
+      "banned": [],
+      "consoleErrors": [],
+      "ms": 9430
+    }
+  ]
+}

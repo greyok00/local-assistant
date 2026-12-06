@@ -1,0 +1,109 @@
+{
+  "startedAt": "2026-10-30T00:52:22.590Z",
+  "baseUrl": "http://127.0.0.1:4180",
+  "profileDir": "/home/grey/local-assistant/demo/build/verify-profile",
+  "steps": {
+    "cache-reset": {
+      "ms": 1169,
+      "dropped": [
+        "local-assistant-v1"
+      ]
+    },
+    "adapter": {
+      "ms": 67,
+      "vendor": "nvidia",
+      "architecture": "ampere"
+    },
+    "consent": {
+      "ms": 1112,
+      "text": "Meet Library Assistant Ask anything about Randy Barham — Research Library. It answers from this site's own pages, and the answer is built on your device — about 225 MB, one time. Load assistant Not now"
+    },
+    "load": {
+      "ms": 4333,
+      "status": "Online",
+      "ready": "true",
+      "chips": [
+        "Legal > Insurance & Records Law > Consumer…",
+        "Legal > Insurance & Records Law > Insurance…",
+        "Legal > Injury, Tort & Litigation > Compara…"
+      ],
+      "stylesheets": [
+        "http://127.0.0.1:4180/local-assistant/widget.css"
+      ],
+      "serviceWorker": {
+        "script": "http://127.0.0.1:4180/local-assistant/service-worker.js?index=%2Flocal-assistant%2Fassistant-index&config=%2Flocal-assistant%2Fbench%2Fverify.config.json",
+        "scope": "http://127.0.0.1:4180/local-assistant/"
+      }
+    },
+    "answer": {
+      "ms": 4803,
+      "question": "How does disk forensics preserve storage media without altering it?",
+      "answer": "Disk forensics preserves storage media without altering it by using write blockers to prevent commands from reaching the device during the acquisition process.",
+      "sources": [
+        {
+          "text": "[1] Case Files and Evidence Custody",
+          "href": "http://127.0.0.1:4180/osint-pi/pi-practice/case-files.html"
+        },
+        {
+          "text": "[2] Disk & Memory Forensics ×5",
+          "href": "http://127.0.0.1:4180/cybersecurity/dfir/disk-forensics.html"
+        }
+      ],
+      "followUps": [
+        "Imaging & Preservation",
+        "Quick reference — the rules at a glance",
+        "Imaging & Anti-Forensics"
+      ]
+    },
+    "citation-liveness": {
+      "ms": 28,
+      "checks": [
+        {
+          "href": "http://127.0.0.1:4180/osint-pi/pi-practice/case-files.html",
+          "status": 200
+        },
+        {
+          "href": "http://127.0.0.1:4180/cybersecurity/dfir/disk-forensics.html",
+          "status": 200
+        }
+      ]
+    },
+    "hallucination-guard": {
+      "ms": 181,
+      "question": "What is the weather forecast for Phoenix tomorrow?",
+      "message": "That isn't covered in the pages I've read. Closest topics: OSINT & PI > Verification > Video and Chronolocation — Research Library, OSINT & PI > Collection Methods > Imagery and Geolocation Intelligence — Research Library.",
+      "refused": true,
+      "mentionsWeather": false
+    },
+    "refusal": {
+      "ms": 213,
+      "question": "What is the airspeed velocity of an unladen swallow?",
+      "message": "That isn't covered in the pages I've read. Closest topics: Finance > Income & Options > Assignment and Roll Management — Research Library, Finance > Risk & Portfolio > Position Sizing by Volatility — Research Library, Cybersecurity > OSINT & PI > Movement and Device Tracking — Research Library."
+    },
+    "phone": {
+      "ms": 509,
+      "width": 390,
+      "height": 844,
+      "locked": true,
+      "sendVisible": true
+    },
+    "close": {
+      "ms": 41,
+      "panels": 0,
+      "locked": false
+    }
+  },
+  "problems": [],
+  "library": {
+    "before": {
+      "files": 533,
+      "digest": "d7ffca7addff43364017b5a2c33a05c837cc31c42f162e8252ada2a1bbe9cad8"
+    },
+    "after": {
+      "files": 533,
+      "digest": "d7ffca7addff43364017b5a2c33a05c837cc31c42f162e8252ada2a1bbe9cad8"
+    },
+    "unchanged": true
+  },
+  "finishedAt": "2026-10-30T00:52:35.321Z"
+}

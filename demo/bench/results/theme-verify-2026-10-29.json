@@ -1,0 +1,133 @@
+{
+  "startedAt": "2026-10-30T00:51:23.399Z",
+  "baseUrl": "http://127.0.0.1:4180",
+  "steps": {
+    "cache-reset": {
+      "ms": 817,
+      "dropped": [
+        "local-assistant-v1"
+      ]
+    },
+    "light": {
+      "ms": 1286,
+      "vars": {
+        "accent": "#c8342a",
+        "onAccent": "#ffffff",
+        "surface": "#fffdf8",
+        "body": "#f7f5f0",
+        "text": "#171310"
+      },
+      "mode": "light",
+      "launcher": [
+        200,
+        52,
+        42
+      ],
+      "panel": [
+        255,
+        253,
+        248
+      ],
+      "page": [
+        247,
+        242,
+        231
+      ],
+      "header": [
+        200,
+        52,
+        42
+      ],
+      "launcherFrom": [
+        200,
+        52,
+        42
+      ]
+    },
+    "answer": {
+      "ms": 12360,
+      "answer": "Disk forensics preserves storage media without altering it by using write blockers to prevent commands from reaching the device during the acquisition process.",
+      "vars": {
+        "accent": "#c8342a",
+        "onAccent": "#ffffff",
+        "surface": "#fffdf8",
+        "body": "#f7f5f0",
+        "text": "#171310"
+      },
+      "mode": "light",
+      "launcher": [
+        200,
+        52,
+        42
+      ],
+      "panel": [
+        255,
+        253,
+        248
+      ],
+      "page": [
+        247,
+        242,
+        231
+      ],
+      "header": [
+        200,
+        52,
+        42
+      ]
+    },
+    "dark": {
+      "ms": 275,
+      "vars": {
+        "accent": "#e2632f",
+        "onAccent": "#16181d",
+        "surface": "#1e1a15",
+        "body": "#0f0d0b",
+        "text": "#f2ece0"
+      },
+      "mode": "dark",
+      "launcher": [
+        226,
+        99,
+        47
+      ],
+      "panel": [
+        30,
+        26,
+        21
+      ],
+      "page": [
+        22,
+        19,
+        15
+      ],
+      "header": [
+        226,
+        99,
+        47
+      ]
+    }
+  },
+  "problems": [],
+  "checks": {
+    "lightAccent": true,
+    "lightSurface": true,
+    "lightPanelMatchesPage": true,
+    "darkAccent": true,
+    "darkSurface": true,
+    "darkPanelMatchesPage": true,
+    "answeredGrounded": true
+  },
+  "library": {
+    "before": {
+      "files": 533,
+      "digest": "d7ffca7addff43364017b5a2c33a05c837cc31c42f162e8252ada2a1bbe9cad8"
+    },
+    "after": {
+      "files": 533,
+      "digest": "d7ffca7addff43364017b5a2c33a05c837cc31c42f162e8252ada2a1bbe9cad8"
+    },
+    "unchanged": true
+  },
+  "finishedAt": "2026-10-30T00:51:38.425Z"
+}
